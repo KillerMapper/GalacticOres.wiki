@@ -26,3 +26,4 @@ Feel free to modify other parameters, look at this page for explanations :http:/
 
 - Check the dimension IDs used by Galaxy Space, especially if you had to change them because ofan ID conflict, and modify the dimension IDs in the config file of COFH world folder to match them.
 - Try /cofh reloadworldgen and see if COFH loaded it correctly. If it didn't, then check if the file is having a valid JSON content, or try to re-paste the pastebin in it
+- You may be in an area of the map already generated. You can enable a retrogen if you want to get ores in already generated chunks (see the COFH wiki) or just go away in the map to generate new chunks with the ores in them.
